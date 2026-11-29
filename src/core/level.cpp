@@ -117,8 +117,11 @@ bool loadBuildingMap(const char* filename,char horizontalConn[NUM_FLOORS][ROOMS_
      }
     }
 
-    if(barCount>=6){
-     int firstBar=1;
+    if(barCount>=5){
+     int firstBar=0;
+     if(barCount>=6){
+      firstBar=1;
+     }
 
      for(int r=0;r<ROOMS_PER_FLOOR;r++){
       int left=barPos[firstBar+r]+1;

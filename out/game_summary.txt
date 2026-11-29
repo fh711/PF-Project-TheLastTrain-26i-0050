@@ -1,0 +1,21 @@
+===========================================
+ THE LAST TRAIN - FINAL SESSION REPORT     
+===========================================
+MISSION RESULT: DEFEAT
+FINAL SCORE   : 120 / 520
+ENERGY LEFT   : 13
+TIME LEFT     : 6
+
+OBJECTIVE CHECKLIST:
+- Master Key Collected   : YES
+- Clue 4 Found           : YES
+- Clue 2 Found           : YES
+- Clue 7 Found           : YES
+- Cabinet Unlocked (427) : YES
+- Train Key Acquired     : YES
+- Fuse Installed         : YES
+- Lift Pass Collected    : YES
+- Passenger Rescued      : NO
+- Cat Secured            : NO
+- Train Prepared/Boarded : NO
+===========================================
